@@ -1,0 +1,5 @@
+21:25:29.866 [TestNG-PoolService-2] DEBUG stepDefinitions.B_ValidateFilterByPriceStep - PRICE FILTER FOR Below ₹60 is working
+21:25:32.464 [TestNG-PoolService-4] DEBUG stepDefinitions.B_ValidateFilterByPriceStep - PRICE FILTER FOR Above ₹70 is working
+21:25:33.325 [TestNG-PoolService-3] DEBUG stepDefinitions.B_ValidateFilterByPriceStep - PRICE FILTER FOR ₹60 - ₹70 is working
+21:25:38.662 [TestNG-PoolService-1] DEBUG stepDefinitions.C_AddToCartStep - item added to cart
+21:25:42.023 [TestNG-PoolService-1] DEBUG stepDefinitions.C_AddToCartStep - CORRECT ITEM GOT ADDED TO CART 
